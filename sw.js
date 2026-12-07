@@ -3,7 +3,7 @@
    Képek (img/k, img/p, img/map): nincs előre letöltés; amit egyszer megnézett a telefon, az a külön, verziófüggetlen IMG tárba kerül
    (előbb a hálózat, net nélkül a tárolt példány), így egy új összeállítás nem dobja el a már látott képeket.
    Google-betűk: tárolt példány, ha van. Minden más (Firebase, PeerJS, hirdetések) érintetlenül a hálózatra megy. */
-const V = "bunker-20261207102747";
+const V = "bunker-20261207103536";
 const IMG = "bunkerimg-1";
 const CORE = ["index.html", "manifest.json", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => {
